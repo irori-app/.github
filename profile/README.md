@@ -8,6 +8,7 @@ An *irori* (囲炉裏) is the sunken hearth of a Japanese house, where everyone 
   <a href="https://irori.app"><b>Website</b></a> ·
   <a href="https://github.com/irori-app/irori#download"><b>Download</b></a> ·
   <a href="https://github.com/irori-app/irori"><b>Source</b></a> ·
+  <a href="https://discord.gg/SxqY7ExZxY"><b>Discord</b></a> ·
   <a href="https://github.com/irori-app/irori/blob/main/docs/FEATURES.md"><b>Full Features</b></a> ·
   <a href="https://github.com/irori-app/irori/issues"><b>Report a problem</b></a>
 </p>
@@ -26,6 +27,10 @@ curl -fsSL https://packages.irori.app/install.sh | sh
 ```
 
 Direct downloads: [Linux AppImage](https://packages.irori.app/download/linux-appimage/) · [Linux Flatpak](https://packages.irori.app/download/linux-flatpak/) · [Windows Setup](https://packages.irori.app/download/windows-setup/) · [Windows Portable](https://packages.irori.app/download/windows-portable/) · [macOS Apple silicon](https://packages.irori.app/download/macos-arm64/) · [macOS Intel](https://packages.irori.app/download/macos-x86_64/) · [All packages and checksums](https://github.com/irori-app/irori#download)
+
+## Join the community
+
+Get setup help, share your library, test nightlies and suggest features on the [Irori Discord](https://discord.gg/SxqY7ExZxY), or follow [@irorilauncher on X](https://x.com/irorilauncher) for release news.
 
 ## What Irori includes
 
